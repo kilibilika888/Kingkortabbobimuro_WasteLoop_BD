@@ -98,7 +98,7 @@ Open `index.html` in a browser. No build step needed.
 - No backend, authentication or persistence in the current prototype.
 
 ## AI usages
-Chatgpt,Claude,Codex,Gemini
+Chatgpt,Claude,Codex,Gemini,Google flow 
 
 ## Team
 

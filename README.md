@@ -7,7 +7,7 @@ WasteLoop BD is a food-waste recovery platform for Bangladesh. It tracks every b
 - **Team:** kingkartabbobimur
 - **Category:** Agritech · Circular Economy · Waste Management
 - **SDGs:** 2 (Zero Hunger), 11 (Sustainable Cities), 12 (Responsible Consumption), 13 (Climate Action)
-
+-**Demo website** https://dashing-ganache-7d818f.netlify.app
 ---
 
 ## The problem

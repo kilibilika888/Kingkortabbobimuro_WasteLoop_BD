@@ -97,6 +97,9 @@ Open `index.html` in a browser. No build step needed.
 - Classification is rule-based and not a substitute for a food-safety inspection.
 - No backend, authentication or persistence in the current prototype.
 
+## AI usages
+Chatgpt,Claude,Codex,Gemini
+
 ## Team
 
 **Team kingkartabbobimur**
